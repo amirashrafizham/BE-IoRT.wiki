@@ -8,13 +8,13 @@
 | RaspberryPi         |  Server to host the Backend API logic and to host the Azure DevOps agent for CICD                |
 | Docker              |  Containerization platform to host the Backend API logic                                         |
 | Azure DevOps        |  Continuous Integration/Continuous Deployment platform                                           |
-| Pi-Top Robotics Kit |  Hardware to maneuver the robot by Pi-Top - Pi-Top OS is used to integrate with the peripherals  |
-| SenseHat            |  Hardware to capture IoT sensor data             
-
+| Pi-Top Robotics Kit |  Hardware to maneuver the robot. Pi-Top OS is used to integrate with the peripherals             |
+| SenseHat            |  Hardware to capture IoT sensor data                                                             | 
+| DJI Tello           |  Hardware to maneuver the drone                                                                  |
 
 ## :computer: Code Structure
 
-![CodeStructure](https://user-images.githubusercontent.com/59201954/157164860-2238caa9-8f78-46bb-87c9-271151f7e003.png)
+<img width="960" alt="Screenshot 2022-06-05 at 10 16 32 PM" src="https://user-images.githubusercontent.com/59201954/172055107-1460dcbd-3893-482e-8110-0625db0d8646.png">
 
 ### Pattern
 

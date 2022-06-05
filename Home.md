@@ -1,4 +1,3 @@
-# 
 
 [![Build status](https://dev.azure.com/amirashrafizham7/IoT%20RaspberryPI/_apis/build/status/Backend%20-%20IoRT%20Raspberry%20Pi)](https://dev.azure.com/amirashrafizham7/IoT%20RaspberryPI/_build/latest?definitionId=4)
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=amirashrafizham_BE-IoRT&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=amirashrafizham_BE-IoRT)

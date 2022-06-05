@@ -1,3 +1,4 @@
+![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
 
 [![Build status](https://dev.azure.com/amirashrafizham7/IoT%20RaspberryPI/_apis/build/status/Backend%20-%20IoRT%20Raspberry%20Pi)](https://dev.azure.com/amirashrafizham7/IoT%20RaspberryPI/_build/latest?definitionId=4)
 [![Quality Gate Status](https://sonarcloud.io/api/project_badges/measure?project=amirashrafizham_BE-IoRT&metric=alert_status)](https://sonarcloud.io/summary/new_code?id=amirashrafizham_BE-IoRT)
@@ -31,10 +32,10 @@ This is a .NET Backend API project and has the following features :
    - Perform unit testing with XUnit
    - Integrate unit testing into CI Pipeline and generate code coverage 
 
-![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
-
 ## :film_strip: Demo
 
 <h6>Controlling the rover from a mobile device</h6>
    
 <img src="https://user-images.githubusercontent.com/59201954/158006331-2770bfc3-a9bc-4d32-8133-aac5ad348dfb.GIF" height=100% width=100%>
+
+![-----------------------------------------------------](https://raw.githubusercontent.com/andreasbm/readme/master/assets/lines/rainbow.png)
